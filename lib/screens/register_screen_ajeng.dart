@@ -43,6 +43,7 @@ class RegisterScreen_ajeng extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
+
                 const Text(
                   "Let's Get Started!",
                   style: TextStyle(
@@ -55,6 +56,7 @@ class RegisterScreen_ajeng extends StatelessWidget {
 
                 const SizedBox(height: 25),
 
+                // FULL NAME
                 TextField(
                   decoration: InputDecoration(
                     labelText: "Nama Lengkap",
@@ -70,6 +72,7 @@ class RegisterScreen_ajeng extends StatelessWidget {
 
                 const SizedBox(height: 20),
 
+                // EMAIL
                 TextField(
                   decoration: InputDecoration(
                     labelText: "Email Kampus",
@@ -85,6 +88,7 @@ class RegisterScreen_ajeng extends StatelessWidget {
 
                 const SizedBox(height: 20),
 
+                // PASSWORD
                 TextField(
                   obscureText: true,
                   decoration: InputDecoration(
@@ -101,10 +105,13 @@ class RegisterScreen_ajeng extends StatelessWidget {
 
                 const SizedBox(height: 30),
 
+                // SIGN UP BUTTON
                 SizedBox(
                   width: double.infinity,
                   child: ElevatedButton(
-                    onPressed: () {},
+                    onPressed: () {
+                      // nanti bisa diisi logic daftar
+                    },
                     style: ElevatedButton.styleFrom(
                       backgroundColor: const Color(0xff3F3351),
                       padding: const EdgeInsets.symmetric(vertical: 16),

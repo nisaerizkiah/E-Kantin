@@ -25,7 +25,7 @@ class HomeScreen_ajeng extends StatelessWidget {
             onPressed: () {},
             icon: const Icon(Iconsax.shopping_bag),
           ),
-          const SizedBox(width: 10)
+          const SizedBox(width: 10),
         ],
       ),
 
