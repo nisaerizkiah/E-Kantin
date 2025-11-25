@@ -53,16 +53,16 @@ Future<void> seedMenuDummy() async {
     },
     {
       "id": "8",
-      "name": "Roti Bakar",
-      "price": 10000,
-      "category": "Snack",
+      "name": "Es Teler",
+      "price": 150000,
+      "category": "minuman",
       "imageUrl": ""
     },
     {
       "id": "9",
-      "name": "Kentang Goreng",
-      "price": 9000,
-      "category": "Snack",
+      "name": "Es Boba",
+      "price": 10000,
+      "category": "Minuman",
       "imageUrl": ""
     },
     {
